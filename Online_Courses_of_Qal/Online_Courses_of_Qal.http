@@ -1,0 +1,6 @@
+@Online_Courses_of_Qal_HostAddress = http://localhost:5161
+
+GET {{Online_Courses_of_Qal_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

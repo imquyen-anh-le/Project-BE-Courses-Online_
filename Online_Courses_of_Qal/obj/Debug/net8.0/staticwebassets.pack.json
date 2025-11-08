@@ -1,0 +1,57 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\user\\OneDrive\\C#\\Online_Courses_of_Qal\\wwwroot\\uploads\\default_img\\8f9cf9c47498fc54329790d635b4db19.jpg",
+      "PackagePath": "staticwebassets\\uploads\\default_img\\8f9cf9c47498fc54329790d635b4db19.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\OneDrive\\C#\\Online_Courses_of_Qal\\wwwroot\\uploads\\file_attached\\4807fc78-c5ad-4330-937e-09b42360e800.txt",
+      "PackagePath": "staticwebassets\\uploads\\file_attached\\4807fc78-c5ad-4330-937e-09b42360e800.txt"
+    },
+    {
+      "Id": "C:\\Users\\user\\OneDrive\\C#\\Online_Courses_of_Qal\\wwwroot\\uploads\\img_courses\\2650170e-df6b-4f7c-b486-e61352cc62a0.jpg",
+      "PackagePath": "staticwebassets\\uploads\\img_courses\\2650170e-df6b-4f7c-b486-e61352cc62a0.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\OneDrive\\C#\\Online_Courses_of_Qal\\wwwroot\\uploads\\img_courses\\4a993abc-4233-48e3-899d-5dc0bc622c83.jpg",
+      "PackagePath": "staticwebassets\\uploads\\img_courses\\4a993abc-4233-48e3-899d-5dc0bc622c83.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\OneDrive\\C#\\Online_Courses_of_Qal\\wwwroot\\uploads\\img_courses\\6f53a90c-08b8-4ff5-89e8-2a0611f948d0.jpg",
+      "PackagePath": "staticwebassets\\uploads\\img_courses\\6f53a90c-08b8-4ff5-89e8-2a0611f948d0.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\OneDrive\\C#\\Online_Courses_of_Qal\\wwwroot\\uploads\\img_courses\\a18baac9-a7d5-48a6-9ac6-2c32253b6a46.jpg",
+      "PackagePath": "staticwebassets\\uploads\\img_courses\\a18baac9-a7d5-48a6-9ac6-2c32253b6a46.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\OneDrive\\C#\\Online_Courses_of_Qal\\wwwroot\\uploads\\img_courses\\e1e9dab3-8f52-4581-bf88-3365a57b20b3.jpg",
+      "PackagePath": "staticwebassets\\uploads\\img_courses\\e1e9dab3-8f52-4581-bf88-3365a57b20b3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\OneDrive\\C#\\Online_Courses_of_Qal\\wwwroot\\uploads\\img_courses\\efe269a1-71a2-4dcb-8837-5cf943835729.jpg",
+      "PackagePath": "staticwebassets\\uploads\\img_courses\\efe269a1-71a2-4dcb-8837-5cf943835729.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\OneDrive\\C#\\Online_Courses_of_Qal\\wwwroot\\uploads\\video_lessons\\4c04f4d7-9a5e-4ced-8c15-3a880eb313bb.mp4",
+      "PackagePath": "staticwebassets\\uploads\\video_lessons\\4c04f4d7-9a5e-4ced-8c15-3a880eb313bb.mp4"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.Online_Courses_of_Qal.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.Online_Courses_of_Qal.props",
+      "PackagePath": "build\\Online_Courses_of_Qal.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.Online_Courses_of_Qal.props",
+      "PackagePath": "buildMultiTargeting\\Online_Courses_of_Qal.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.Online_Courses_of_Qal.props",
+      "PackagePath": "buildTransitive\\Online_Courses_of_Qal.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

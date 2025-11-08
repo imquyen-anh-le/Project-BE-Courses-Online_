@@ -1,0 +1,38 @@
+Dùng Git Cơ Bản : 
+
+1. Clone code từ web về máy 
+
+B1 : tạo 1 nơi để chứa code sẽ clone về
+B2 : chuột phải và dùng Git bash here 
+B3 : gõ lệnh : git clone + "chuỗi https copy được từ web" 
+
+2. Tạo 1 project ở trên Github 
+
+B1 tạo repository trên github 
+B2 kéo cái vừa tạo về máy rồi chọn Git bash here
+B3 viết code
+B4 : gõ lệnh để đẩy lên github  
+các câu lệnh thường dùng : 
+
+git status : kiểm tra trạng thái file ( mới cũ , back up lên hay chưa ? 
+git add . ( thêm file ) 
+git commit -m "your message" : tạo nội dung commit  
+git push origin main  -> dùng để đẩy code lên lại github 
+
+3. Có sẵn 1 Project local rồi đẩy lên Git 
+
+B1 tạo repository trên github 
+B2 vào fold có code sẵn của bạn rồi chọn  Git bash here
+B3 viết thêm code or sửa 
+
+b4 : gõ lệnh để đẩy lại lên git  
+các câu lệnh thường dùng : 
+
+git init 
+git status : kiểm tra trạng thái file ( mới cũ , back up lên hay chưa ? 
+git add . ( thêm file ) hoặc có thể thêm file cự thế = git add tênfile.dinhdang or = git add ten
+git commit -m "your message" : tạo nội dung commit  
+git remote add origin https://github.com/imquyen-anh-le/....
+git push origin master  -> dùng để đẩy code lên lại github 
+
+
